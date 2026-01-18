@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore - Boutique Tech</title>
+
+  <!-- Bootstrap CSS pour un style moderne et responsive -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1580913424706-8f034bc778aa?auto=format&fit=crop&w=1400&q=80") center/cover no-repeat;
+      color: white;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .hero h1 { font-size: 3rem; }
+    .product-card img { height: 200px; object-fit: contain; }
+  </style>
+</head>
+
+<body>
+  <!-- En‑tête / Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">TechStore </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#produits">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section Bannière -->
+  <header class="hero text-center">
+    <div class="container">
+      <h1 class="fw-bold">Bienvenue chez TechStore</h1>
+      <p class="lead">Les meilleurs produits tech au meilleur prix</p>
+    </div>
+  </header>
+
+  <!-- Section Produits -->
+  <section id="produits" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Nos Produits Phare</h2>
+      <div class="row g-4 justify-content-center">
+
+        <!-- iPhone 14 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card shadow-sm h-100 text-center">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/IPhone_14_Starlight_PDP_Image.png" class="card-img-top" alt="Apple iPhone 14">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Apple iPhone 14</h5>
+              <p class="card-text">Smartphone puissant d’Apple avec écran OLED de 6,1 pouces. :contentReference[oaicite:0]{index=0}</p>
+              <p class="fw-bold">Prix : 589 000 CFA</p>
+              <a href="#" class="btn btn-primary mt-auto">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Samsung Galaxy S23 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card shadow-sm h-100 text-center">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Samsung_Galaxy_S23%2B_%28Front%29.png" class="card-img-top" alt="Samsung Galaxy S23">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Samsung Galaxy S23</h5>
+              <p class="card-text">Smartphone Android avec écran AMOLED haute définition. :contentReference[oaicite:1]{index=1}</p>
+              <p class="fw-bold">Prix : 555 000 CFA</p>
+              <a href="#" class="btn btn-primary mt-auto">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sony WH-1000XM5 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card shadow-sm h-100 text-center">
+            <img src="https://cdn.shopify.com/s/files/1/0265/6880/7351/products/portada_wh1000xm5_1024x1024.png" class="card-img-top" alt="Sony WH-1000XM5">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Sony WH‑1000XM5</h5>
+              <p class="card-text">Casque audio sans fil à réduction de bruit premium. :contentReference[oaicite:2]{index=2}</p>
+              <p class="fw-bold">Prix : 260 000 CFA</p>
+              <a href="#" class="btn btn-primary mt-auto">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MacBook Air M2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card product-card shadow-sm h-100 text-center">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/MacBook_Air_M2_2022.png" class="card-img-top" alt="MacBook Air M2">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">MacBook Air M2</h5>
+              <p class="card-text">Ultraportable Apple avec puce M2 pour performances remarquables.</p>
+              <p class="fw-bold">Prix : 785 000 CFA</p>
+              <a href="#" class="btn btn-primary mt-auto">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section À propos -->
+  <section id="apropos" class="bg-light py-5">
+    <div class="container text-center">
+      <h2>À propos de TechStore</h2>
+      <p class="lead">TechStore propose une sélection des meilleurs produits électroniques et technologiques, alliant performance, design et innovation.</p>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <footer id="contact" class="bg-dark text-white text-center py-4">
+    <p>Contactez‑nous : support@techstore.sn | +221 77 123 45 67</p>
+    <p> 2026 TechStore — Tous droits réservés</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
